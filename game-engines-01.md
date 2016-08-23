@@ -1,4 +1,4 @@
-There are quite a few voxel/block/minecraft-ish game engines out there. Some to consider:
+There are quite a few voxel/block/minecraft-ish game engines out there. We need something which is cross-platform (Mac/Linux/Windows) and networked/multiplayer. Examples:
 
 cleven
 - Common Lisp; looks like a work in progress -- not our friend?
