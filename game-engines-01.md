@@ -7,11 +7,14 @@ Craft (fogleman)
 - written in C; popular
 https://www.michaelfogleman.com/craft/
 
+minetest
+- lua and C++; popular; should consider
+
 pycraft
 - Python is a good introductory language; worth considering?
 
 terasology
-- Java 8; seems widely used; worth considering?
+- Java 8; seems widely used; should consider
 
 voxeljs.com
 - browser-based; javascript; worth considering
