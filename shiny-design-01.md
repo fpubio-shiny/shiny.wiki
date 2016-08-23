@@ -1,5 +1,7 @@
 A version with similarities to minecraft... largely Abhi-inspired...
 
+[[game engines 01]]
+
 **start of game**
 - user starts with capacity to choose from three cells with different characteristics (e.g., different abilities to mate, different inherent mutation rates, speed of movement, different abilities to use energy sources, ...)
 
