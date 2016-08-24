@@ -1,6 +1,9 @@
 There are quite a few voxel/block/minecraft-ish game engines out there. We need something which:
+
 [ ] is cross-platform (Mac/Linux/Windows)
+
 [ ] supports networked/multiplayer play 
+
 [ ] supports population(s) of cells/organisms which are acting autonomously (not user-driven) to move, replicate, mutate, mate, etc.
 
 Examples of possibilities:
