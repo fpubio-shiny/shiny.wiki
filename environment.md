@@ -1,3 +1,5 @@
+We need to decide a few things, keeping in mind the goals of keeping it simple, fun, and true to ENS theory...
+
 **dimensionality** of world
 
 Q: 2D? 3D?
