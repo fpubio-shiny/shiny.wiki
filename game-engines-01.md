@@ -22,7 +22,7 @@ pycraft
 - Python is a good introductory language; worth considering?
 
 terasology
-- Java 8; seems widely used; should consider
+- Java 8; seems widely used; should consider https://github.com/MovingBlocks/Terasology/wiki/Why-Terasology
 
 voxeljs.com
 - browser-based; javascript; worth considering
