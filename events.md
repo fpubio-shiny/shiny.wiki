@@ -4,7 +4,7 @@ What are the 'non-negotiables' in terms of events?
 
 ## cell division
 
-A cell should be able to divide into two daughter cells.
+A cell should be able to divide into two daughter cells. Before we even consider mating, let's see if we can pull this off (keep it simple...).
 
 ## mutation
 
