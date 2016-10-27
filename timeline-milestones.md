@@ -1,8 +1,8 @@
-[ ] select game engine for a trial run
+[x] select game engine [[game-engines]] for a trial run
 
-[ ] github project is set up
+[ ] github project (source code) is set up
 
-[ ] establish biweekly meeting day/time
+[x] establish regular meeting day/time
 
 [ ] revisit game engine selection and game design documents
 
